@@ -1,73 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — Full Page Screenshot: WebSnap for Safari</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; Safari Setup — Full Page Screenshot: WebSnap</title>
+  <meta name="description" content="Setup guide and customer support for Full Page Screenshot: WebSnap for Safari on Mac, iPhone, and iPad." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/full-page-screenshot-site/support.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Full Page Screenshot: WebSnap icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Full Page Screenshot: WebSnap icon" />
         <span>WebSnap</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="./">Home</a>
+        <a href="./#live-demo">Live Demo</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>Support — Full Page Screenshot: WebSnap</h1>
-      <p>Need help enabling WebSnap in Safari, capturing Retina tall pages, auto-blurring sensitive fields, handing off pages to the Companion App, or exporting Markdown? Follow the quick guide below or open a support ticket anytime.</p>
+  <main class="prose" id="install">
+    <h1>Support &amp; Quick Setup</h1>
+    <p>Need help enabling Full Page Screenshot: WebSnap in Safari, capturing Retina tall pages, auto-blurring sensitive fields, adding device frames &amp; timestamp stamps, or clipping clean Markdown? Everything you need is right here.</p>
 
-      <h2>Enable in Safari on Mac</h2>
-      <ol>
-        <li>Install and open <strong>WebSnap Capture</strong> on your Mac.</li>
-        <li>Open <strong>Safari → Settings (⌘,) → Extensions</strong>.</li>
-        <li>Check <strong>Full Page Screenshot: WebSnap</strong> and grant access on sites you want to capture.</li>
-        <li>Click the WebSnap viewfinder icon in Safari's toolbar (or press <code>⌥⇧F</code> for Full Page, <code>⌥⇧V</code> for Visible Area, or <code>⌥⇧M</code> for Markdown).</li>
-      </ol>
+    <h2>Enable WebSnap on Mac (macOS Safari)</h2>
+    <ol>
+      <li>Install and open <strong>WebSnap Capture</strong> from your Applications folder.</li>
+      <li>Open <strong>Safari → Settings (⌘,) → Extensions</strong>.</li>
+      <li>Check <strong>Full Page Screenshot: WebSnap</strong> and grant access on sites you wish to capture.</li>
+      <li>Click the WebSnap viewfinder icon in Safari's toolbar (or press <code>⌥⇧F</code> for Full Page, <code>⌥⇧V</code> for Visible Area, or <code>⌥⇧M</code> for Markdown), or right-click any page/selection via the context menu.</li>
+    </ol>
 
-      <h2>Enable in Safari on iPhone &amp; iPad</h2>
-      <ol>
-        <li>Open the <strong>Settings</strong> app → <strong>Apps → Safari → Extensions</strong>.</li>
-        <li>Tap <strong>Full Page Screenshot: WebSnap</strong> and turn <strong>Allow Extension</strong> ON.</li>
-        <li>In Safari, tap the Extensions icon in the address bar and choose <strong>WebSnap</strong> to capture full scrolling PNG/JPEG screenshots, drag touch-friendly region boxes, auto-blur private info, or clip Markdown.</li>
-      </ol>
+    <h2>Enable WebSnap on iPhone &amp; iPad (iOS / iPadOS Safari)</h2>
+    <ol>
+      <li>Open the Apple <strong>Settings</strong> app → <strong>Apps → Safari → Extensions</strong>.</li>
+      <li>Tap <strong>Full Page Screenshot: WebSnap</strong> and switch <strong>Allow Extension</strong> ON.</li>
+      <li>In Safari, tap the Extensions icon in the address bar and choose <strong>WebSnap</strong> to capture full scrolling PNG/JPEG screenshots, drag touch-friendly region boxes, auto-blur private info, or clip Markdown.</li>
+    </ol>
 
-      <h2>Frequently Asked Questions</h2>
-      <h3>Why did sticky headers, chat widgets, or cookie banners disappear after the top section?</h3>
-      <p>WebSnap automatically hides <code>position: fixed</code> and <code>position: sticky</code> bars, floating chat bubbles, and cookie banners after capturing the top fold so they don't repeat across the middle of your stitched screenshot—then restores every style when capture finishes. You can toggle <strong>Hide Sticky Headers</strong> anytime in the popup or companion app.</p>
+    <h2>Frequently Asked Questions</h2>
+    <h3>Why did sticky headers, chat widgets, or cookie banners disappear after the top fold?</h3>
+    <p>WebSnap automatically hides <code>position: fixed</code> and <code>position: sticky</code> bars, floating chat bubbles, and cookie banners after capturing the top fold so they do not repeat across your stitched screenshot—then restores every style cleanly when finished.</p>
 
-      <h3>How does 1-Click Auto-Detect &amp; Blur Sensitive Info work?</h3>
-      <p>Right after capturing, open the local <strong>WebSnap Editor</strong> and click <strong>Auto-Detect &amp; Blur Sensitive Info</strong>. WebSnap scans visible page text locally on-device for email addresses, Luhn-verified payment card numbers, phone numbers, and API tokens and places instant pixelate/blur redaction boxes—with full Undo support.</p>
+    <h3>How does 1-Click Auto-Blur &amp; Footer Timestamp Stamp work?</h3>
+    <p>Toggle <strong>Auto-Blur Detected PII</strong> in the popup's Capture tab or click <strong>Auto-Detect &amp; Blur Sensitive Info</strong> inside WebSnap Editor to locally redact emails, Luhn-verified cards, phone numbers, and API tokens. Enable <strong>Watermark &amp; Timestamp Stamp</strong> in Settings or the Editor to add a clean <code>Captured from domain • Date</code> footer strip.</p>
 
-      <h3>How does Capture in Companion App work?</h3>
-      <p>Tap <strong>Capture in Companion App</strong> inside the Safari popup to pass the active webpage URL straight into the native SwiftUI <strong>WebSnap Capture</strong> studio for full-page capture, CoreImage redaction, or Markdown library saving.</p>
+    <h3>How does the Companion App handoff work?</h3>
+    <p>Tap the <strong>Open Companion App</strong> button in the WebSnap header to open the active webpage straight inside the native SwiftUI <strong>WebSnap Capture</strong> studio for full-page capture, CoreImage redaction, or Markdown library saving.</p>
 
-      <h3>Does WebSnap upload my screenshots or webpages to any server?</h3>
-      <p>Never. Every Retina scroll stitch, PII scan, blur redaction, browser mockup render, and Markdown clip runs 100% locally on your Mac, iPhone, or iPad.</p>
-
-      <h2>Contact Support</h2>
-      <p>Have a question, bug report, or feature suggestion? Reach our support tracker directly on GitHub:<br>
-      <a href="https://github.com/geometry-dash-4all/full-page-screenshot-site/issues/new" rel="noopener">Open a WebSnap Support Request on GitHub →</a></p>
-    </div>
+    <h2>Contact Support</h2>
+    <p>Have a question, bug report, or feature suggestion? Reach our support tracker directly on GitHub:<br />
+      <a href="https://github.com/geometry-dash-4all/full-page-screenshot-site/issues/new" rel="noopener">Open a WebSnap Support Request on GitHub →</a>
+    </p>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Full Page Screenshot: WebSnap for Safari</span>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
+  <div class="wrap">
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
         <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/geometry-dash-4all/full-page-screenshot-site/issues/new" rel="noopener">GitHub Support</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Full Page Screenshot: WebSnap.</div>
+    </footer>
+  </div>
 </body>
 </html>

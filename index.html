@@ -1,93 +1,384 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Full Page Screenshot: WebSnap — Safari Capture, Blur Redact &amp; Markdown</title>
-  <meta name="description" content="Capture entire scrolling Safari webpages as crisp Retina PNG or JPEG screenshots, auto-blur emails, cards, and tokens, frame mockups, and clip clean Markdown—100% locally on Mac, iPhone, and iPad.">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Full Page Screenshot: WebSnap — Safari Scroll Capture, Blur Redact &amp; Markdown</title>
+  <meta name="description" content="Capture full scrolling Safari webpages as crisp Retina PNG or JPEG screenshots, auto-blur emails, cards, and tokens, frame device mockups, and clip clean Markdown—100% on-device for Mac, iPhone, and iPad." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/full-page-screenshot-site/" />
+  <meta property="og:title" content="Full Page Screenshot: WebSnap — Safari Capture, Blur Redact &amp; Markdown" />
+  <meta property="og:description" content="Stitch full scrolling PNG/JPEG screenshots in Safari, 1-click auto-blur private info, add device mockup frames &amp; timestamps, and clip clean Markdown—100% on-device." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://geometry-dash-4all.github.io/full-page-screenshot-site/" />
+  <meta property="og:image" content="https://geometry-dash-4all.github.io/full-page-screenshot-site/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Full Page Screenshot: WebSnap — Safari Capture, Blur Redact &amp; Markdown" />
+  <meta name="twitter:image" content="https://geometry-dash-4all.github.io/full-page-screenshot-site/og-image.png" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Full Page Screenshot: WebSnap",
+    "operatingSystem": "macOS, iOS, iPadOS",
+    "applicationCategory": "ProductivityApplication",
+    "softwareVersion": "1.2.0",
+    "offers": {
+      "@type": "Offer",
+      "price": "2.99",
+      "priceCurrency": "USD"
+    },
+    "url": "https://geometry-dash-4all.github.io/full-page-screenshot-site/",
+    "image": "https://geometry-dash-4all.github.io/full-page-screenshot-site/og-image.png",
+    "description": "100% on-device Safari Web Extension and SwiftUI Companion App for full-page scrolling PNG/JPEG screenshots, smart PII blur redaction, device-frame mockups, and clean Markdown web clipping."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does WebSnap upload my screenshots or browsing history?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Never. Every full-page scrolling stitch, PII auto-blur scan, browser mockup frame, footer watermark stamp, and Markdown extraction runs 100% locally on your Mac, iPhone, or iPad."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does WebSnap prevent repeated sticky headers and chat widgets?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "After capturing the top fold, WebSnap temporarily hides fixed and sticky navigation bars, floating chat bubbles, and cookie banners while scrolling through subsequent sections, then restores page styling cleanly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a monthly subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Never. Full Page Screenshot: WebSnap is a single one-time Universal Purchase ($2.99) covering macOS, iOS, and iPadOS — with both the Safari Extension and native SwiftUI Companion App included."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Full Page Screenshot: WebSnap icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Full Page Screenshot: WebSnap icon" />
         <span>WebSnap</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
+        <a href="#features">Features</a>
+        <a href="#live-demo">Live Demo</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <section class="hero">
-    <div class="container hero-inner">
-      <span class="badge">v1.1.0 • Universal Safari Extension • Mac, iPhone &amp; iPad</span>
-      <h1>Full Page Screenshot: WebSnap</h1>
+    <section class="hero">
+      <div class="pill">v1.2.0 • Safari Web Extension • Mac, iPhone &amp; iPad</div>
+      <h1>Full-Page Safari Screenshots, Smart Blur &amp; Clean Markdown</h1>
       <p class="lead">
-        Capture entire scrolling Safari webpages as crystal-clear Retina PNG or JPEG screenshots, automatically detect and blur emails, cards, and API tokens in one click, frame captures in rounded browser mockups, or clip clean Markdown—100% locally on your Apple device.
+        Capture entire scrolling Safari webpages as crystal-clear Retina PNG or JPEG images, auto-blur emails, cards, and API tokens in one click, wrap shots in rounded device frames with source timestamps, or clip clean Markdown—100% on-device.
       </p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="#features">Explore Capabilities</a>
-        <a class="btn btn-secondary" href="support.html">Setup &amp; Support</a>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html#install">Get WebSnap for Safari</a>
+        <a class="btn secondary" href="#live-demo">Try Markdown &amp; PII Demo</a>
       </div>
-    </div>
-  </section>
-
-  <section id="features" class="section">
-    <div class="container">
-      <h2>Built for Real Visual Capture &amp; Markdown Workflows</h2>
-      <p class="sub">One-time universal purchase ($2.99) — zero accounts, zero tracking, zero cloud servers.</p>
-      <div class="grid">
-        <article class="card">
-          <h3>HiDPI Retina Scrolling Stitch</h3>
-          <p>Exact <code>devicePixelRatio</code> (1x/2x/3x) stitching with automatic suppression of sticky bars, floating chat bubbles, and cookie banners after the top fold.</p>
-        </article>
-        <article class="card">
-          <h3>Visible &amp; Touch Region Select</h3>
-          <p>Snap the current Safari viewport or drag a live pixel-dimension box across any webpage section on Mac, iPhone, or iPad.</p>
-        </article>
-        <article class="card">
-          <h3>1-Click Smart PII Auto-Blur</h3>
-          <p>Automatically detect and blur emails, Luhn-verified payment cards, phone numbers, and API tokens—or annotate manually with highlights, arrows, labels, and crop.</p>
-        </article>
-        <article class="card">
-          <h3>Browser-Frame Mockups</h3>
-          <p>Wrap screenshots in sleek macOS-style rounded browser frames with soft shadows and gradient canvas padding ready for sharing.</p>
-        </article>
-        <article class="card">
-          <h3>Clean Markdown Web Clipper</h3>
-          <p>Extract headings, links, code blocks, quotes, and GFM tables into tidy Markdown with YAML frontmatter—full English, Vietnamese &amp; CJK support.</p>
-        </article>
-        <article class="card">
-          <h3>Native Companion App Bridge</h3>
-          <p>Send any active Safari tab directly to the on-device SwiftUI Capture Studio, CoreImage Redactor, searchable Markdown Clips library, and offline Capture Gallery.</p>
-        </article>
+      <div class="trust-bar">
+        <span>✓ 100% On-Device Processing</span>
+        <span>✓ Data Not Collected</span>
+        <span>✓ One-Time Universal Purchase</span>
+        <span>✓ Zero Cloud Uploads</span>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section alt">
-    <div class="container">
-      <h2>100% On-Device Privacy</h2>
-      <ul class="checklist">
-        <li><strong>Data Not Collected:</strong> Full Page Screenshot: WebSnap never collects browsing history, captured screenshots, clipped Markdown, or analytics.</li>
-        <li><strong>Zero Cloud Uploads:</strong> Every scrolling stitch, PII auto-blur, browser-frame export, and Markdown conversion runs locally on your Mac, iPhone, or iPad.</li>
-        <li><strong>Minimal Safari Permissions:</strong> Uses strictly on-demand <code>activeTab</code>, <code>scripting</code>, <code>nativeMessaging</code>, and local <code>storage</code> only when you initiate a capture or clip.</li>
-      </ul>
-    </div>
-  </section>
+    <!-- 3-Column App & Extension Screenshots Showcase -->
+    <section class="showcase-grid" aria-label="WebSnap App & Extension Showcase">
+      <figure class="card showcase-card">
+        <img src="assets/preview-1.jpg" alt="WebSnap Safari Extension 3-tab popup and full-page Retina scrolling capture" loading="lazy" />
+        <figcaption>Safari Extension: 3-Tab Capture, Markdown Clipper &amp; Export Settings</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-2.jpg" alt="WebSnap Visual Annotator with 1-click PII blur redaction, footer timestamp stamp, and device frame mockup" loading="lazy" />
+        <figcaption>1-Click PII Auto-Blur, Footer Stamp &amp; Rounded Device Mockup Frames</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-3.jpg" alt="WebSnap Native SwiftUI Companion App on iPhone and iPad" loading="lazy" />
+        <figcaption>Native SwiftUI Companion App Included for Mac, iPhone &amp; iPad</figcaption>
+      </figure>
+    </section>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Full Page Screenshot: WebSnap for Safari</span>
-      <div class="footer-links">
+    <div id="features" class="section-head">
+      <h2>Six Capture &amp; Redaction Superpowers Built for Safari</h2>
+      <p>Precision scrolling capture, privacy-first redaction, mockup framing, and structured Markdown—all running locally on your Apple devices.</p>
+    </div>
+
+    <section class="grid-3">
+      <article class="card">
+        <div class="card-icon">📸</div>
+        <h3>HiDPI Retina Scrolling Stitch</h3>
+        <p>Exact <code>devicePixelRatio</code> (1x/2x/3x) tile stitching with automatic suppression of sticky navbars, floating chat widgets, and cookie banners after the top fold.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">✂️</div>
+        <h3>Visible &amp; Touch Region Select</h3>
+        <p>Capture the visible Safari viewport or drag a live pixel-dimension selection box across any webpage section on Mac, iPhone, or iPad.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🛡️</div>
+        <h3>1-Click Smart PII Auto-Blur</h3>
+        <p>Detect and redact emails, Luhn-verified payment cards, phone numbers, and API tokens automatically—plus pixelate mosaic, frosted blur, highlights, arrows, and crop.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🖼️</div>
+        <h3>Device Frames &amp; Footer Stamp</h3>
+        <p>Wrap screenshots in Clean, Soft Gradient, or Midnight browser frames and add an optional footer watermark stamp with source domain and capture date.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">📝</div>
+        <h3>Clean Markdown Web Clipper</h3>
+        <p>Extract headings, fenced code blocks, blockquotes, and GFM tables with optional YAML frontmatter—or right-click selected text to clip straight to Markdown.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">📱</div>
+        <h3>Native SwiftUI Companion App</h3>
+        <p>Hand off any Safari tab straight to the native Capture Studio, CoreImage Redactor, searchable Markdown Clips library, and offline Capture Gallery.</p>
+      </article>
+    </section>
+
+    <!-- Interactive Web Demo Widget: HTML-to-Markdown Cleaner & PII Redactor Preview -->
+    <section id="live-demo" class="tool-box">
+      <div class="tool-head">
+        <div>
+          <h2>Interactive HTML-to-Markdown Cleaner &amp; PII Redactor Preview</h2>
+          <p style="margin:0;color:var(--muted);">Test WebSnap's on-device Markdown extraction and automatic PII detection right in your browser.</p>
+        </div>
+        <div class="tool-controls">
+          <label class="check-pill">
+            <input type="checkbox" id="demoFrontmatter" checked />
+            <span>YAML Frontmatter</span>
+          </label>
+          <label class="check-pill">
+            <input type="checkbox" id="demoRedactPii" checked />
+            <span>Auto-Mask PII</span>
+          </label>
+          <button type="button" class="btn secondary sm" id="demoResetBtn">Reset Sample</button>
+        </div>
+      </div>
+
+      <div class="demo-split">
+        <div class="demo-pane">
+          <label for="demoHtmlInput">
+            <span>Input Webpage HTML</span>
+            <span>Editable</span>
+          </label>
+          <textarea id="demoHtmlInput" spellcheck="false"></textarea>
+        </div>
+        <div class="demo-pane">
+          <div class="pane-head">
+            <span>Clean Markdown Output</span>
+            <span id="demoStats">0 words</span>
+          </div>
+          <pre id="demoMdOutput" class="demo-pre"></pre>
+        </div>
+      </div>
+
+      <div class="pii-bar">
+        <strong id="demoPiiHeadline">Scanning for emails, Luhn cards, phones &amp; API tokens…</strong>
+        <div id="demoPiiBadges" class="pii-badges"></div>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <section class="faq-grid">
+      <div class="card">
+        <h3>Does WebSnap upload my screenshots or data?</h3>
+        <p>Never. Every Retina scroll stitch, PII auto-blur scan, device mockup frame, footer watermark stamp, and Markdown extraction runs 100% locally on your Mac, iPhone, or iPad.</p>
+      </div>
+      <div class="card">
+        <h3>What happens to sticky headers and chat widgets?</h3>
+        <p>WebSnap hides <code>position: fixed</code> and <code>position: sticky</code> navbars, chat bubbles, and cookie notices after capturing the top fold, then restores all styles cleanly when finished.</p>
+      </div>
+      <div class="card">
+        <h3>Is there a monthly subscription?</h3>
+        <p>Never. Full Page Screenshot: WebSnap is a single one-time Universal Purchase ($2.99) covering macOS, iOS, and iPadOS — with both the Safari Extension and native Companion App included.</p>
+      </div>
+    </section>
+
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
+        <a href="#live-demo">Live Demo</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Full Page Screenshot: WebSnap. All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const SAMPLE_HTML = `<article>
+  <h1>Q4 Release Audit &amp; Architecture Notes</h1>
+  <p>Captured locally with <strong>WebSnap v1.2.0</strong>. Contact <a href="mailto:alice.nguyen@websnap.local">alice.nguyen@websnap.local</a> or call +1 (415) 555-0192.</p>
+  <p>Test Card: 4532 0151 1283 0366 • Token: <code>sk_live_9988776655443322aabb</code></p>
+  <table>
+    <thead><tr><th>Export</th><th>Mode</th><th>Privacy</th></tr></thead>
+    <tbody>
+      <tr><td>Full-Page PNG</td><td>Lossless</td><td>100% On-Device</td></tr>
+      <tr><td>Markdown Clip</td><td>YAML + GFM</td><td>Zero Uploads</td></tr>
+    </tbody>
+  </table>
+  <pre><code class="language-swift">let snap = try await webView.captureFullScrollingPage()</code></pre>
+</article>`;
+
+      const htmlInput = document.getElementById('demoHtmlInput');
+      const mdOutput = document.getElementById('demoMdOutput');
+      const statsEl = document.getElementById('demoStats');
+      const piiHeadline = document.getElementById('demoPiiHeadline');
+      const piiBadges = document.getElementById('demoPiiBadges');
+      const chkYaml = document.getElementById('demoFrontmatter');
+      const chkMask = document.getElementById('demoRedactPii');
+      const resetBtn = document.getElementById('demoResetBtn');
+
+      function isValidLuhn(raw) {
+        const digits = String(raw || '').replace(/\D/g, '');
+        if (digits.length < 13 || digits.length > 19 || /^(\d)\1+$/.test(digits)) return false;
+        let sum = 0, dbl = false;
+        for (let i = digits.length - 1; i >= 0; i--) {
+          let d = digits.charCodeAt(i) - 48;
+          if (dbl) { d *= 2; if (d > 9) d -= 9; }
+          sum += d;
+          dbl = !dbl;
+        }
+        return sum % 10 === 0;
+      }
+
+      function maskVal(type, raw) {
+        if (type === 'email') {
+          const at = raw.indexOf('@');
+          return at > 1 ? raw[0] + '•••' + raw.slice(at) : '•••@•••';
+        }
+        if (type === 'card') return '•••• ' + raw.replace(/\D/g, '').slice(-4);
+        if (type === 'phone') return '•••-' + raw.replace(/\D/g, '').slice(-4);
+        return raw.slice(0, 6) + '••••';
+      }
+
+      function detectPii(text) {
+        const found = [];
+        const cardSpans = [];
+        let m;
+        const cardRe = /\b(?:\d[ -]*?){13,19}\b/g;
+        while ((m = cardRe.exec(text)) !== null) {
+          const digits = m[0].replace(/\D/g, '');
+          if (digits.length >= 13 && digits.length <= 19) {
+            cardSpans.push([m.index, m.index + m[0].length]);
+            if (isValidLuhn(digits)) found.push({ type: 'card', value: m[0].trim(), masked: maskVal('card', m[0]) });
+          }
+        }
+        const tokRe = /\b(?:sk_live|sk_test|ghp|AIza)_[A-Za-z0-9_-]{8,}\b/g;
+        while ((m = tokRe.exec(text)) !== null) found.push({ type: 'token', value: m[0], masked: maskVal('token', m[0]) });
+        const emailRe = /\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/g;
+        while ((m = emailRe.exec(text)) !== null) found.push({ type: 'email', value: m[0], masked: maskVal('email', m[0]) });
+        const phoneRe = /(?:^|[^\dA-Za-z])((?:\+?\d{1,3}[\s.-]?)?(?:\(\d{2,4}\)[\s.-]?|\d{2,4}[\s.-])\d{3,4}[\s.-]?\d{3,4})(?=$|[^\dA-Za-z])/g;
+        while ((m = phoneRe.exec(text)) !== null) {
+          const s = m.index + m[0].indexOf(m[1]), e = s + m[1].length;
+          if (!cardSpans.some(([a, b]) => s < b && e > a)) {
+            found.push({ type: 'phone', value: m[1], masked: maskVal('phone', m[1]) });
+          }
+        }
+        return found;
+      }
+
+      function nodeToMd(node, inPre) {
+        if (!node) return '';
+        if (node.nodeType === 3) return inPre ? node.nodeValue : node.nodeValue.replace(/[ \t\r\n]+/g, ' ');
+        if (node.nodeType !== 1) return '';
+        const tag = node.tagName.toLowerCase();
+        if (['script', 'style', 'noscript'].includes(tag)) return '';
+        const kids = () => Array.from(node.childNodes).map((c) => nodeToMd(c, inPre)).join('');
+        if (/^h[1-6]$/.test(tag)) return '\n\n' + '#'.repeat(Number(tag[1])) + ' ' + kids().trim() + '\n\n';
+        if (tag === 'p') return '\n\n' + kids().trim() + '\n\n';
+        if (tag === 'strong' || tag === 'b') return '**' + kids().trim() + '**';
+        if (tag === 'em' || tag === 'i') return '*' + kids().trim() + '*';
+        if (tag === 'code') return inPre ? node.textContent : '`' + node.textContent.trim() + '`';
+        if (tag === 'pre') {
+          const cEl = node.querySelector('code');
+          const m = ((cEl && cEl.className) || '').match(/language-([a-z0-9_+#-]+)/i);
+          return '\n\n```' + (m ? m[1] : '') + '\n' + node.textContent.trim() + '\n```\n\n';
+        }
+        if (tag === 'a') {
+          const href = node.getAttribute('href') || '';
+          const t = kids().trim();
+          return href ? `[${t}](${href})` : t;
+        }
+        if (tag === 'table') {
+          const rows = Array.from(node.querySelectorAll('tr')).map((tr) =>
+            Array.from(tr.children).map((td) => td.textContent.replace(/\s+/g, ' ').trim())
+          ).filter((r) => r.length > 0);
+          if (!rows.length) return '';
+          const cols = Math.max(...rows.map((r) => r.length));
+          const fmt = (r) => '| ' + Array.from({ length: cols }, (_, i) => r[i] || '').join(' | ') + ' |';
+          return '\n\n' + [fmt(rows[0]), '| ' + Array(cols).fill('---').join(' | ') + ' |', ...rows.slice(1).map(fmt)].join('\n') + '\n\n';
+        }
+        return kids();
+      }
+
+      function renderDemo() {
+        const doc = new DOMParser().parseFromString(htmlInput.value, 'text/html');
+        let md = nodeToMd(doc.body, false).replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+        const plain = doc.body ? doc.body.textContent || '' : '';
+        const pii = detectPii(plain);
+
+        if (chkMask.checked) {
+          pii.forEach((item) => {
+            md = md.split(item.value).join(item.masked);
+          });
+        }
+
+        if (chkYaml.checked) {
+          const h1 = doc.querySelector('h1');
+          const title = (h1 ? h1.textContent : 'WebSnap Preview').replace(/"/g, '\\"').trim();
+          md = `---\ntitle: "${title}"\nurl: "https://websnap.local/demo"\ncaptured_at: "2026-12-01T09:41:00Z"\n---\n\n${md}`;
+        }
+
+        mdOutput.textContent = md;
+        const words = md.replace(/^---[\s\S]*?---/, '').trim().split(/\s+/).filter(Boolean).length;
+        const tables = doc.querySelectorAll('table').length;
+        const codeBlocks = doc.querySelectorAll('pre').length;
+        statsEl.textContent = `${words} words • ${tables} table • ${codeBlocks} code`;
+
+        piiBadges.innerHTML = '';
+        if (pii.length === 0) {
+          piiHeadline.textContent = 'No sensitive PII patterns detected in current HTML.';
+        } else {
+          piiHeadline.textContent = `Detected ${pii.length} sensitive item${pii.length === 1 ? '' : 's'} (100% local scan):`;
+          pii.forEach((item) => {
+            const chip = document.createElement('span');
+            chip.className = 'pii-chip';
+            chip.innerHTML = `<strong>${item.type}</strong> ${chkMask.checked ? item.masked : item.value}`;
+            piiBadges.appendChild(chip);
+          });
+        }
+      }
+
+      htmlInput.value = SAMPLE_HTML;
+      htmlInput.addEventListener('input', renderDemo);
+      chkYaml.addEventListener('change', renderDemo);
+      chkMask.addEventListener('change', renderDemo);
+      resetBtn.addEventListener('click', () => { htmlInput.value = SAMPLE_HTML; renderDemo(); });
+      renderDemo();
+    })();
+  </script>
 </body>
 </html>

@@ -1,58 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Full Page Screenshot: WebSnap for Safari</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Full Page Screenshot: WebSnap</title>
+  <meta name="description" content="Privacy Policy for Full Page Screenshot: WebSnap for Safari on macOS, iOS, and iPadOS. Data Not Collected — 100% on-device capture, redaction, and Markdown clipping." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/full-page-screenshot-site/privacy.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Full Page Screenshot: WebSnap icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Full Page Screenshot: WebSnap icon" />
         <span>WebSnap</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
+        <a href="./">Home</a>
+        <a href="./#live-demo">Live Demo</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html" class="active">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>Privacy Policy — Full Page Screenshot: WebSnap</h1>
-      <p><strong>Effective Date:</strong> December 1, 2026</p>
+  <main class="prose">
+    <h1>Privacy Policy — Full Page Screenshot: WebSnap</h1>
+    <p><strong>Effective date:</strong> December 1, 2026</p>
+    <p><strong>Summary: Data Not Collected.</strong> Full Page Screenshot: WebSnap does not collect, transmit, sell, rent, or share any personal data, browsing history, captured screenshots, redacted images, clipped Markdown notes, or usage analytics. Every feature runs <strong>100% locally on your Apple device</strong>.</p>
 
-      <h2>Summary: Data Not Collected</h2>
-      <p><strong>Full Page Screenshot: WebSnap</strong> does not collect, transmit, sell, rent, or share any personal data, browsing history, captured screenshots, redacted images, clipped Markdown notes, or usage analytics. Every feature operates <strong>100% locally on your Apple device</strong>.</p>
+    <h2>1. Data We Collect</h2>
+    <p>None. WebSnap collects zero personal information, zero browsing history, zero screenshot contents, zero analytics, zero crash telemetry, and zero advertising identifiers. No account or login is required.</p>
 
-      <h2>What Stays Strictly On Your Device</h2>
-      <ul>
-        <li><strong>Full-Page &amp; Region Screenshots:</strong> Captured webpage tiles are stitched at native Retina resolution in memory on your device and displayed inside the local WebSnap Editor or saved in your private local Capture Gallery container. Images are never uploaded to any remote server.</li>
-        <li><strong>Smart PII Auto-Blur &amp; Annotations:</strong> Automatic detection of emails, payment card patterns, phone numbers, and API tokens—along with pixelate mosaic redactions, highlights, arrows, crops, and rounded browser frames—runs strictly on-device via local HTML5 Canvas (Safari extension) and Apple CoreImage / CoreGraphics (native companion app).</li>
-        <li><strong>Markdown Clips, Native Handoff &amp; Preferences:</strong> Clipped Markdown notes, format preferences, and Safari-to-Companion App handoff URLs stay strictly on your device inside Safari's local extension storage (<code>browser.storage.local</code>) and your device's local app container.</li>
-      </ul>
+    <h2>2. On-Device Processing</h2>
+    <ul>
+      <li><strong>Full-Page &amp; Region Screenshots:</strong> Webpage tiles are stitched at native Retina resolution in memory on your device inside the local WebSnap Editor or saved in your private local Capture Gallery container. Images are never uploaded to any remote server.</li>
+      <li><strong>Smart PII Auto-Blur &amp; Footer Stamps:</strong> Detection of emails, Luhn-verified payment card patterns, phone numbers, and API tokens—along with pixelate mosaic/blur redactions, highlights, arrows, crops, footer timestamp stamps, and rounded device frames—runs strictly on-device via local HTML5 Canvas (Safari extension) and Apple CoreImage / CoreGraphics (native companion app).</li>
+      <li><strong>Markdown Clips &amp; Preferences:</strong> Clipped Markdown notes, format preferences, and Safari-to-Companion App handoff URLs stay strictly on your device inside Safari's local extension storage (<code>browser.storage.local</code>) and your app's private local container.</li>
+    </ul>
 
-      <h2>Third-Party Services &amp; Tracking</h2>
-      <p>Full Page Screenshot: WebSnap contains zero third-party SDKs, zero analytics trackers, zero advertising networks, and zero remote telemetry connections. When you enter a website URL inside the companion app's Full Page Capture view, your device connects directly to that website using Apple's WebKit framework.</p>
+    <h2>3. Minimal Safari Permissions</h2>
+    <p>The Safari Web Extension requests only <code>activeTab</code>, <code>contextMenus</code>, <code>nativeMessaging</code>, <code>scripting</code>, and <code>storage</code> so it interacts strictly with the active tab on your command. WebSnap never monitors background browsing.</p>
 
-      <h2>Contact</h2>
-      <p>If you have any questions regarding this Privacy Policy, please reach us via our support tracker:<br>
-      <a href="https://github.com/geometry-dash-4all/full-page-screenshot-site/issues/new" rel="noopener">Contact WebSnap Support on GitHub →</a></p>
-    </div>
+    <h2>4. Third-Party Services</h2>
+    <p>WebSnap contains zero third-party SDKs, zero analytics trackers, and zero advertising networks. When you load a URL inside the companion app's capture studio, your device connects directly to that webpage via Apple's WebKit framework.</p>
+
+    <h2>5. Contact</h2>
+    <p>Questions about privacy or support? Reach us via our <a href="https://github.com/geometry-dash-4all/full-page-screenshot-site/issues/new" rel="noopener">GitHub Support Tracker →</a> or visit our <a href="support.html">Support Page</a>.</p>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Full Page Screenshot: WebSnap for Safari</span>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
+  <div class="wrap">
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
         <a href="support.html">Support</a>
+        <a href="https://github.com/geometry-dash-4all/full-page-screenshot-site/issues/new" rel="noopener">GitHub Support</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Full Page Screenshot: WebSnap.</div>
+    </footer>
+  </div>
 </body>
 </html>
