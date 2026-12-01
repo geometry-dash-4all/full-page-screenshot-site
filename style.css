@@ -1,21 +1,52 @@
 :root {
-  --bg: #f5f5f7;
-  --surface: #ffffff;
-  --surface-2: #eceef2;
-  --border: rgba(15, 23, 42, 0.08);
-  --text: #111827;
-  --muted: #526074;
-  --accent: #0284c7;
-  --accent-strong: #0369a1;
-  --accent-soft: rgba(2, 132, 199, 0.10);
-  --cyan: #06b6d4;
-  --good: #059669;
-  --good-bg: rgba(5, 150, 105, 0.12);
-  --warn: #d97706;
-  --warn-bg: rgba(217, 119, 6, 0.13);
-  --danger: #dc2626;
-  --danger-bg: rgba(220, 38, 38, 0.12);
-  --shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 2px 6px rgba(15, 23, 42, 0.03), 0 14px 36px rgba(15, 23, 42, 0.06);
+  /* US Dollar Archival Print Proofing Table */
+  --bg: #F2EFE6;
+  --surface: #FAF8F2;
+  --surface-2: #E3DFCE;
+  --border: rgba(21, 77, 66, 0.16);
+  --text: #16211C;
+  --muted: #4E5D55;
+  --accent: #154D42;
+  --accent-strong: #0F3A31;
+  --accent-text: #FAF8F2;
+  --accent-soft: rgba(21, 77, 66, 0.11);
+  --brass: #9A6B16;
+  --brass-soft: rgba(154, 107, 22, 0.14);
+  --cyan: #9A6B16;
+  --good: #154D42;
+  --good-bg: rgba(21, 77, 66, 0.12);
+  --warn: #9A6B16;
+  --warn-bg: rgba(154, 107, 22, 0.14);
+  --danger: #B91C1C;
+  --danger-bg: rgba(185, 28, 28, 0.12);
+  --shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 1px 3px rgba(22, 33, 28, 0.06), 0 10px 24px rgba(22, 33, 28, 0.06);
+  --recess: inset 0 1px 2px rgba(22, 33, 28, 0.09);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101714;
+    --surface: #16211C;
+    --surface-2: #0A110E;
+    --border: rgba(45, 212, 191, 0.16);
+    --text: #EFECE2;
+    --muted: #8FA398;
+    --accent: #2DD4BF;
+    --accent-strong: #14B8A6;
+    --accent-text: #0A110E;
+    --accent-soft: rgba(45, 212, 191, 0.14);
+    --brass: #D4A74A;
+    --brass-soft: rgba(212, 167, 74, 0.15);
+    --cyan: #D4A74A;
+    --good: #2DD4BF;
+    --good-bg: rgba(45, 212, 191, 0.14);
+    --warn: #D4A74A;
+    --warn-bg: rgba(212, 167, 74, 0.15);
+    --danger: #F87171;
+    --danger-bg: rgba(248, 113, 113, 0.15);
+    --shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 2px 8px rgba(0, 0, 0, 0.34), 0 14px 28px rgba(0, 0, 0, 0.42);
+    --recess: inset 0 1px 3px rgba(0, 0, 0, 0.48);
+  }
 }
 
 * { box-sizing: border-box; }
@@ -42,6 +73,7 @@ header.nav {
   align-items: center;
   justify-content: space-between;
   padding: 18px 0;
+  border-bottom: 1px solid var(--border);
   gap: 16px;
   flex-wrap: wrap;
 }
@@ -52,16 +84,18 @@ header.nav {
   gap: 11px;
   text-decoration: none;
   color: var(--text);
-  font-weight: 800;
-  font-size: 17px;
-  letter-spacing: -0.025em;
+  font-family: Georgia, "New York", "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: -0.01em;
 }
 
 .nav-brand img {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.22);
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  box-shadow: 0 3px 10px rgba(21, 77, 66, 0.18);
 }
 
 .nav-links {
@@ -85,7 +119,7 @@ header.nav {
 }
 
 .hero {
-  padding: 52px 0 38px;
+  padding: 50px 0 38px;
   text-align: center;
 }
 
@@ -93,13 +127,15 @@ header.nav {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 15px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent-strong);
-  font-size: 12px;
-  font-weight: 750;
-  letter-spacing: 0.03em;
+  padding: 6px 14px;
+  border-radius: 4px;
+  border: 1px dashed var(--brass);
+  background: var(--brass-soft);
+  color: var(--brass);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   margin-bottom: 18px;
 }
@@ -107,15 +143,16 @@ header.nav {
 h1 {
   margin: 0 auto 18px;
   max-width: 880px;
+  font-family: Georgia, "New York", "Times New Roman", serif;
   font-size: clamp(34px, 5vw, 54px);
   line-height: 1.07;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.02em;
 }
 
 .lead {
   max-width: 720px;
   margin: 0 auto 30px;
-  font-size: clamp(16px, 2vw, 19px);
+  font-size: clamp(16px, 2vw, 18.5px);
   color: var(--muted);
 }
 
@@ -131,23 +168,24 @@ h1 {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 13px 22px;
-  border-radius: 12px;
+  padding: 12px 22px;
+  border-radius: 6px;
   font-weight: 700;
   font-size: 15px;
   text-decoration: none;
-  border: 1px solid transparent;
+  border: 1px solid var(--border);
   cursor: pointer;
   font-family: inherit;
-  transition: transform 0.1s ease, box-shadow 0.15s ease;
+  transition: transform 0.1s ease, background 0.15s ease;
 }
 
 .btn:active { transform: scale(0.985); }
 
 .btn.primary {
   background: var(--accent);
-  color: #ffffff;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 8px 20px rgba(2, 132, 199, 0.24);
+  border-color: var(--accent);
+  color: var(--accent-text);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.20), 0 8px 20px rgba(21, 77, 66, 0.22);
 }
 
 .btn.primary:hover { background: var(--accent-strong); }
@@ -155,7 +193,6 @@ h1 {
 .btn.secondary {
   background: var(--surface);
   color: var(--text);
-  border-color: transparent;
   box-shadow: var(--shadow);
 }
 
@@ -167,7 +204,7 @@ h1 {
 .btn.sm {
   padding: 8px 14px;
   font-size: 13px;
-  border-radius: 9px;
+  border-radius: 5px;
 }
 
 .trust-bar {
@@ -176,12 +213,13 @@ h1 {
   gap: 24px;
   flex-wrap: wrap;
   margin-top: 26px;
-  font-size: 13px;
-  font-weight: 600;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 12px;
+  font-weight: 700;
   color: var(--muted);
 }
 
-/* 3-Column Screenshot Showcase */
+/* 3-Column Archival Proofing Sheet Showcase */
 .showcase-grid {
   margin: 26px 0 44px;
   display: grid;
@@ -192,18 +230,20 @@ h1 {
 .showcase-card {
   margin: 0;
   padding: 14px;
+  position: relative;
 }
 
 .showcase-card img {
   width: 100%;
   height: auto;
-  border-radius: 12px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
   display: block;
 }
 
 .showcase-card figcaption {
   margin-top: 10px;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 650;
   color: var(--muted);
 }
@@ -217,8 +257,9 @@ h1 {
 
 .section-head h2 {
   margin: 0 0 10px;
+  font-family: Georgia, "New York", "Times New Roman", serif;
   font-size: clamp(26px, 3.5vw, 36px);
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
 }
 
 .section-head p {
@@ -236,28 +277,31 @@ h1 {
 
 .card {
   background: var(--surface);
-  border: none;
-  border-radius: 20px;
-  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 22px;
   box-shadow: var(--shadow);
 }
 
 .card-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 11px;
-  background: var(--accent-soft);
-  color: var(--accent-strong);
+  width: 38px;
+  height: 38px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  box-shadow: var(--recess);
+  color: var(--brass);
   display: grid;
   place-items: center;
-  font-size: 19px;
+  font-size: 18px;
   margin-bottom: 14px;
 }
 
 .card h3 {
   margin: 0 0 8px;
+  font-family: Georgia, "New York", "Times New Roman", serif;
   font-size: 18px;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
 }
 
 .card p {
@@ -269,9 +313,9 @@ h1 {
 /* Interactive Tool Box */
 .tool-box {
   background: var(--surface);
-  border: none;
-  border-radius: 24px;
-  padding: 28px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 26px;
   margin: 28px 0 46px;
   box-shadow: var(--shadow);
 }
@@ -282,18 +326,21 @@ h1 {
   align-items: flex-start;
   gap: 16px;
   flex-wrap: wrap;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
 }
 
 .tool-box h2 {
   margin: 0 0 6px;
+  font-family: Georgia, "New York", "Times New Roman", serif;
   font-size: 24px;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.015em;
 }
 
 .tool-controls {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   flex-wrap: wrap;
 }
 
@@ -302,9 +349,10 @@ h1 {
   align-items: center;
   gap: 7px;
   padding: 7px 12px;
-  border-radius: 999px;
+  border-radius: 5px;
   background: var(--surface-2);
   border: 1px solid var(--border);
+  box-shadow: var(--recess);
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
@@ -333,11 +381,12 @@ h1 {
 
 .demo-pane label,
 .pane-head {
-  font-size: 11.5px;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 11px;
   font-weight: 750;
-  color: var(--muted);
+  color: var(--brass);
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -347,9 +396,10 @@ h1 {
   width: 100%;
   min-height: 220px;
   padding: 13px;
-  border-radius: 12px;
+  border-radius: 6px;
   border: 1px solid var(--border);
-  background: var(--bg);
+  background: var(--surface-2);
+  box-shadow: var(--recess);
   color: var(--text);
   font-family: ui-monospace, "SF Mono", Menlo, monospace;
   font-size: 12.5px;
@@ -368,10 +418,10 @@ h1 {
   max-height: 280px;
   overflow: auto;
   padding: 13px;
-  border-radius: 12px;
+  border-radius: 6px;
   border: 1px solid var(--border);
-  background: #0b1926;
-  color: #e0f2fe;
+  background: #0F231E;
+  color: #E7F3EE;
   font-family: ui-monospace, "SF Mono", Menlo, monospace;
   font-size: 12.5px;
   line-height: 1.5;
@@ -382,9 +432,9 @@ h1 {
 .pii-bar {
   margin-top: 14px;
   padding: 14px 16px;
-  border-radius: 14px;
+  border-radius: 6px;
   background: var(--surface-2);
-  border: 1px solid var(--border);
+  border: 1px dashed var(--brass);
   font-size: 14px;
 }
 
@@ -400,15 +450,15 @@ h1 {
   align-items: center;
   gap: 6px;
   padding: 4px 10px;
-  border-radius: 999px;
+  border-radius: 4px;
   background: var(--surface);
-  border: 1px solid rgba(2, 132, 199, 0.25);
+  border: 1px solid var(--border);
   font-size: 12.5px;
   font-weight: 600;
 }
 
 .pii-chip strong {
-  color: var(--accent-strong);
+  color: var(--brass);
   text-transform: uppercase;
   font-size: 10.5px;
 }
@@ -424,7 +474,11 @@ h1 {
 .prose {
   max-width: 800px;
   margin: 24px auto 64px;
-  padding: 0 24px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
 }
 
 .prose h1 {
@@ -435,30 +489,33 @@ h1 {
 
 .prose h2 {
   margin-top: 30px;
+  font-family: Georgia, "New York", "Times New Roman", serif;
   font-size: 20px;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
 }
 
 .prose p,
 .prose li {
-  color: #334155;
+  color: var(--muted);
 }
 
 .prose code {
   background: var(--surface-2);
+  border: 1px solid var(--border);
   padding: 2px 6px;
-  border-radius: 6px;
+  border-radius: 4px;
   font-size: 13px;
+  color: var(--text);
 }
 
 .prose a {
-  color: var(--accent-strong);
-  font-weight: 600;
+  color: var(--accent);
+  font-weight: 650;
 }
 
 footer.site {
   border-top: 1px solid var(--border);
-  padding: 28px 0 46px;
+  padding: 26px 0 44px;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
