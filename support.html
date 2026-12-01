@@ -24,7 +24,7 @@
   <main class="section">
     <div class="container prose">
       <h1>Support — Full Page Screenshot: WebSnap</h1>
-      <p>Need help enabling WebSnap in Safari, capturing tall pages, redacting private details, or exporting Markdown? Follow the quick guide below or open a support ticket anytime.</p>
+      <p>Need help enabling WebSnap in Safari, capturing Retina tall pages, auto-blurring sensitive fields, handing off pages to the Companion App, or exporting Markdown? Follow the quick guide below or open a support ticket anytime.</p>
 
       <h2>Enable in Safari on Mac</h2>
       <ol>
@@ -38,18 +38,21 @@
       <ol>
         <li>Open the <strong>Settings</strong> app → <strong>Apps → Safari → Extensions</strong>.</li>
         <li>Tap <strong>Full Page Screenshot: WebSnap</strong> and turn <strong>Allow Extension</strong> ON.</li>
-        <li>In Safari, tap the Extensions icon in the address bar and choose <strong>WebSnap</strong> to capture full scrolling PNG/JPEG screenshots, redact with blur, or clip Markdown.</li>
+        <li>In Safari, tap the Extensions icon in the address bar and choose <strong>WebSnap</strong> to capture full scrolling PNG/JPEG screenshots, drag touch-friendly region boxes, auto-blur private info, or clip Markdown.</li>
       </ol>
 
       <h2>Frequently Asked Questions</h2>
-      <h3>Why did sticky headers disappear after the top of my full-page screenshot?</h3>
-      <p>WebSnap automatically hides <code>position: fixed</code> and <code>position: sticky</code> navigation bars after the first section so they don't repeat across the middle of your stitched screenshot. You can toggle <strong>Hide Sticky Headers</strong> anytime in the popup or companion app.</p>
+      <h3>Why did sticky headers, chat widgets, or cookie banners disappear after the top section?</h3>
+      <p>WebSnap automatically hides <code>position: fixed</code> and <code>position: sticky</code> bars, floating chat bubbles, and cookie banners after capturing the top fold so they don't repeat across the middle of your stitched screenshot—then restores every style when capture finishes. You can toggle <strong>Hide Sticky Headers</strong> anytime in the popup or companion app.</p>
 
-      <h3>How do I obscure sensitive emails or account numbers before sharing?</h3>
-      <p>Right after capturing, the built-in local <strong>WebSnap Editor</strong> opens automatically. Keep <strong>Blur Redact</strong> selected (Pixelate Mosaic, Soft Frosted Blur, or Solid Privacy Bar) and drag over any sensitive region before downloading PNG/JPEG or copying to clipboard.</p>
+      <h3>How does 1-Click Auto-Detect &amp; Blur Sensitive Info work?</h3>
+      <p>Right after capturing, open the local <strong>WebSnap Editor</strong> and click <strong>Auto-Detect &amp; Blur Sensitive Info</strong>. WebSnap scans visible page text locally on-device for email addresses, Luhn-verified payment card numbers, phone numbers, and API tokens and places instant pixelate/blur redaction boxes—with full Undo support.</p>
+
+      <h3>How does Capture in Companion App work?</h3>
+      <p>Tap <strong>Capture in Companion App</strong> inside the Safari popup to pass the active webpage URL straight into the native SwiftUI <strong>WebSnap Capture</strong> studio for full-page capture, CoreImage redaction, or Markdown library saving.</p>
 
       <h3>Does WebSnap upload my screenshots or webpages to any server?</h3>
-      <p>Never. Every scroll stitch, blur redaction, browser mockup render, and Markdown clip runs 100% locally on your Mac, iPhone, or iPad.</p>
+      <p>Never. Every Retina scroll stitch, PII scan, blur redaction, browser mockup render, and Markdown clip runs 100% locally on your Mac, iPhone, or iPad.</p>
 
       <h2>Contact Support</h2>
       <p>Have a question, bug report, or feature suggestion? Reach our support tracker directly on GitHub:<br>
